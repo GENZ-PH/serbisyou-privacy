@@ -1,0 +1,42 @@
+Privacy Policy for Serbisyou
+Last Updated: January 08, 2026
+
+1. Introduction Welcome to Serbisyou ("we," "our," or "us"). Serbisyou is a mobile application designed to connect service providers with clients, facilitating instant bookings, communication, and service reviews.
+
+We are committed to protecting your personal information and your right to privacy. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.
+
+2. Information We Collect To provide our services, we collect specific information when you use our app:
+
+Personal Information: When you register or update your profile, we may collect your Name, Email Address, and Profile Picture.
+
+Authentication Data: If you sign in using social media accounts (Google or Facebook), we collect your Social Provider ID (e.g., googleId, facebookId) and public profile information authorized by you. We also store secure credentials if you sign up via email/password.
+
+Usage Data: We collect information on how you interact with the app, including search queries, booking history, and reviews posted.
+
+3. How We Use Your Information We use the collected data for the following purposes:
+
+Service Delivery: To create and manage your account, verify your identity via OAuth (Google/Facebook), and facilitate bookings between clients and providers.
+
+Communication: To enable seamless communication between you and service providers regarding appointments.
+
+Improvement: To analyze usage trends and improve our smart search filters and user interface.
+
+Security: To maintain the safety of our platform using industry-standard security measures (such as JWT tokens and password hashing).
+
+4. Third-Party Services We may share data with trusted third-party services solely for the purpose of app functionality:
+
+Google & Facebook: Used for authentication (OAuth). We do not post to your social media timelines without your explicit permission.
+
+Cloud Storage/Hosting: [Optional: Insert if you use a specific service like Firebase/AWS] for storing user data and files securely.
+
+5. Data Retention and Deletion We retain your personal information only for as long as is necessary for the purposes set out in this Privacy Policy. You have the right to request the deletion of your account and associated data at any time by contacting us.
+
+6. Children’s Privacy Our services are not intended for children under the age of 13. We do not knowingly collect personal identifiable information from children under 13. If we discover that a child under 13 has provided us with personal information, we will immediately delete this from our servers.
+
+7. Changes to This Privacy Policy We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+
+8. Contact Us If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
+
+Email: developer@serbisyou.com
+
+Address: Malaybalay, Bukidnon, Philippines
